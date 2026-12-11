@@ -108,7 +108,7 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    "https://*.vercel.app",
+    'https://kiokokamundukoi.pythonanywhere.com',
 ]
 
 SECURE_PROXY_SSL_HEADER = (
